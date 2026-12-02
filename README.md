@@ -17,6 +17,7 @@ AI-сервисы и автоматизация бизнеса: от поиск�
 | [**AI-Floor**](https://github.com/ShubaAlex/ai-floor-visualizer) | Примерка выбранного пола на фото комнаты в нужной укладке и направлении | ~1,5 ₽ за картинку, разметка маски для дообучения |
 | [**Контроль оплат и отгрузок**](https://github.com/ShubaAlex/payment-shipment-control) | Сверка выписок, касс и эквайринга со счетами, платёжки поставщикам из почты, бот команды | 800 тыс. ₽ расхождений найдено до отгрузки, ~40 ПП в день автоматически |
 | [**Аналитика продаж с 2015 года**](https://github.com/ShubaAlex/sales-analytics-dashboard) | 11 лет таблиц, 1С и CRM → единая база и дашборд на 14 вкладок с доступом по ролям | Метрики по менеджерам, брендам, клиентам и повторным покупкам |
+| [**RAG-консультант магазина**](https://github.com/ShubaAlex/floor-rag-consultant) | Ответы покупателям по базе знаний из голосовых, видео и статей: гибридный поиск (multi-vector + BM25, RRF), Claude Haiku | hit@3 0,98 на 42 вопросах, 41/42 ответов верны, ~0,1 ₽ за ответ |
 | [Рекомендательная система постов](https://github.com/ShubaAlex/Post-recommendation-system) | Учебный проект: персонализация ленты по профилю и активности пользователя | Karpov.Courses |
 
 ### Стек
@@ -31,4 +32,4 @@ Telegram [@shuba_alex](https://t.me/shuba_alex) · lexshubin@gmail.com · Сан
 
 ---
 
-**In English.** AI Product Specialist with 15+ years in digital and e-commerce. Since 2025 I build AI services for a trading company — LLM assistants, speech-to-text, computer vision, integrations with CRM, ERP and banks — from finding the problem in a process to a tool people use every day. Projects above: sales assistant, payment reconciliation, call transcription (LangGraph), visual search by photo, floor visualizer, sales analytics.
+**In English.** AI Product Specialist with 15+ years in digital and e-commerce. Since 2025 I build AI services for a trading company — LLM assistants, speech-to-text, computer vision, integrations with CRM, ERP and banks — from finding the problem in a process to a tool people use every day. Projects above: sales assistant, payment reconciliation, call transcription (LangGraph), RAG consultant on a curated knowledge base, visual search by photo, floor visualizer, sales analytics.
